@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Proyección Social{% endblock %}</title>
+    <!-- <link rel="stylesheet" href="/static/css/style.css"> -->
+</head>
+
+<body>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/nosotros">Nosotros</a>
+        <a href="/documentos">Documentos</a>
+        <a href="/eventos">Eventos</a>
+    </nav>
+
+    {% block content %}{% endblock %}
+
+    <footer>
+        <p>Oficina de Proyección Social - UNAP</p>
+    </footer>
+</body>
+
+</html>
